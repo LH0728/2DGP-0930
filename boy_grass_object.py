@@ -50,10 +50,20 @@ class BigBall:
         self.y -= self.speed
         if self.y <= 72:
             self.y = 72
-    pass
+
 
 class SmallBall:
-    pass
+    def __init__(self):
+        self.x = random.randint(100,700)
+        self.y = 599
+        self.image = load_image('ball21x21.png')
+        self.speed = random.randint(1, 10)
+    def draw(self):
+        self.image.draw(self.x , self.y)
+    def update(self):
+        self.y -= self.speed
+        if self.y <= 72:
+            self.y = 72
 
 
 def handle_events():
