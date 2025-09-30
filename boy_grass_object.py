@@ -94,7 +94,7 @@ def reset_world():
     world += bigballs
     smallballs = [SmallBall() for _ in range(10)]
     world += smallballs
-    pass
+
 
 def update_world():
     for game_object in world:
