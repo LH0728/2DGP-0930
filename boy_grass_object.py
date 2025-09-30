@@ -48,8 +48,8 @@ class BigBall:
         self.image.draw(self.x , self.y)
     def update(self):
         self.y -= self.speed
-        if self.y == 30:
-            self.speed = 0
+        if self.y <= 72:
+            self.y = 72
     pass
 
 class SmallBall:
