@@ -92,6 +92,8 @@ def reset_world():
     world.append(zombie)
     bigballs = [BigBall() for _ in range(10)]
     world += bigballs
+    smallballs = [SmallBall() for _ in range(10)]
+    world += smallballs
     pass
 
 def update_world():
