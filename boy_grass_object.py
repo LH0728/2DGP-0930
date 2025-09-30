@@ -46,6 +46,10 @@ class BigBall:
         self.speed = random.randint(1, 10)
     def draw(self):
         self.image.draw(self.x , self.y)
+    def update(self):
+        self.y -= self.speed
+        if self.y == 30:
+            self.speed = 0
     pass
 
 class SmallBall:
