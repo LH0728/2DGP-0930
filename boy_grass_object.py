@@ -80,6 +80,8 @@ def reset_world():
     world += team
     zombie = Zombie()
     world.append(zombie)
+    bigballs = [BigBall() for _ in range(10)]
+    world += bigballs
     pass
 
 def update_world():
