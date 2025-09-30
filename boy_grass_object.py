@@ -39,6 +39,11 @@ class Zombie:
         self.frame = (self.frame + 1) % 10
 
 class BigBall:
+    def __init__(self):
+        self.x = random.randint(100,700)
+        self.y = 599
+        self.image = load_image('ball41x41.png')
+        self.speed = random.randint(1, 10)
     pass
 
 class SmallBall:
