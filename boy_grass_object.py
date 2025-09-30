@@ -38,6 +38,13 @@ class Zombie:
         self.x += 10
         self.frame = (self.frame + 1) % 10
 
+class BigBall:
+    pass
+
+class SmallBall:
+    pass
+
+
 def handle_events():
     global running
     events = get_events()
