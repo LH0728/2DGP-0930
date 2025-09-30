@@ -44,6 +44,8 @@ class BigBall:
         self.y = 599
         self.image = load_image('ball41x41.png')
         self.speed = random.randint(1, 10)
+    def draw(self):
+        self.image.draw(self.x , self.y)
     pass
 
 class SmallBall:
