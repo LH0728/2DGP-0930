@@ -62,8 +62,8 @@ class SmallBall:
         self.image.draw(self.x , self.y)
     def update(self):
         self.y -= self.speed
-        if self.y <= 72:
-            self.y = 72
+        if self.y <= 65:
+            self.y = 65
 
 
 def handle_events():
